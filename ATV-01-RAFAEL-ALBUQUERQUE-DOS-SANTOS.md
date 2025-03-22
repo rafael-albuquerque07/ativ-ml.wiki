@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>Atividade 01 (ATIV-01) - Básico em Machine Learning - Aluno: Rafael Albuquerque dos Santos</h1>
+<!--StartFragment--><html><head></head><body><h1>Atividade 01 (ATIV-01) - Básico em Machine Learning</h1>
 <h2>1. Explique, com suas palavras, o que é machine learning?</h2>
 <p>Machine Learning é um ramo da Inteligência Artificial que permite aos computadores aprenderem padrões a partir de dados, sem serem explicitamente programados para cada tarefa específica. Em vez de escrever regras detalhadas para resolver um problema, fornecemos dados ao algoritmo e permitimos que ele identifique padrões e relações por conta própria.</p>
 <p>De forma simplificada, o machine learning funciona como um processo de aprendizado semelhante ao humano, mas baseado em métodos estatísticos e matemáticos. O sistema "aprende" com exemplos e experiências passadas para fazer previsões ou tomar decisões sobre novos dados.</p>
